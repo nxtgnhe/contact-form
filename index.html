@@ -1,1 +1,58 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css?family=Karla&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Contact form</title>
+</head>
+<body>
+  <section class="form">
+    <div class="form-content">
+  <h1 class="form-title">Contact Us</h1>
+    <form action="">
+      <div class="name">
+        <div class="firstname">
+  <p class="form-description">First Name <span class="form-description-required">*</span></p>
+  <input type="text" class="input__text" required>
+          </div>
+          <div class="lastname">
+  <p class="form-description">Last Name <span class="form-description-required">*</span></p>
+  <input type="text" class="input__text" required>
+  </div>
+</div>
+<div class="email">
+  <p class="form-description">Email Address <span class="form-description-required">*</span></p>
+  <input type="email" class="input__text" required>
+  </div>
+  
+    
+ <p class="form-description" for="query">Query Type <span class="form-description-required">*</span></p>
+ <div class="query">
+ <div class="query-general">
+ <input class="radio-input" type="radio" name="query" id="general" value="General Enquiry" required><label for="general" class="radio-value"> General Enquiry</label>
+ </div>
+ 
+ <div class="query-support">
+  <input class="radio-input" type="radio" name="query" id="support" value="Support Request" required><label for="support" class="radio-value"> Support Request</label>
+
+  </div>
+  </div>
+
+<div class="message">
+ <p class="form-description">Message <span class="form-description-required">*</span></p> 
+ <textarea class="input__text" required></textarea>
+  </div>
+  <div class="checkbox-submit">
+    <label for="check">
+  <input type="checkbox" class="input__text" name="" id="check" required><span class="form-description-check">I consent to being contacted by the team </span><span class="form-description-required">*</span>
+</div></label>
+  <button type="submit" class="btn-submit">Submit</button>
+      </form>
+      </div>
+  </section>
+</body>
+</html>
